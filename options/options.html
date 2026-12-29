@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>TabEQ — Settings</title>
+  <script src="../shared/theme-init.js"></script>
+  <link rel="stylesheet" href="../shared/ui.css" />
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <main class="options-container">
+    <header class="glass-card options-header">
+      <div class="brand-group">
+        <div class="brand-mark">EQ</div>
+        <div>
+          <h1 class="options-title">TabEQ Settings</h1>
+          <p class="options-subtitle">Customize appearance, default headphone profile, and shortcuts</p>
+        </div>
+      </div>
+      <span class="save-badge" id="save-badge">Saved</span>
+    </header>
+
+    <section class="glass-card option-section">
+      <h2>Appearance</h2>
+      <div class="option-row">
+        <div>
+          <div class="option-label">Theme</div>
+          <div class="option-desc">Dark theme is default; System follows your OS</div>
+        </div>
+        <div class="segmented" role="radiogroup" aria-label="Theme">
+          <button class="seg-btn" data-theme="dark">Dark</button>
+          <button class="seg-btn" data-theme="light">Light</button>
+          <button class="seg-btn" data-theme="system">System</button>
+        </div>
+      </div>
+
+      <div class="option-row">
+        <div>
+          <div class="option-label">Accent Color</div>
+          <div class="option-desc">Highlights EQ curve, spectrum bars, and active presets</div>
+        </div>
+        <div class="accent-swatches" id="accent-swatches"></div>
+      </div>
+    </section>
+
+    <section class="glass-card option-section">
+      <h2>Default Audio Profile</h2>
+      <div class="option-row">
+        <div>
+          <div class="option-label">Default Preset for New Tabs</div>
+          <div class="option-desc">Automatically applied to tabs without custom adjustments</div>
+        </div>
+        <select id="default-preset-select" class="styled-select"></select>
+      </div>
+    </section>
+
+    <section class="glass-card option-section">
+      <h2>Saved Custom Presets</h2>
+      <div id="custom-presets-list" class="custom-list"></div>
+    </section>
+
+    <section class="glass-card option-section">
+      <h2>Keyboard Shortcuts</h2>
+      <div class="shortcuts-grid">
+        <div class="shortcut-item"><span>Open TabEQ Panel</span><kbd>Alt + Shift + E</kbd></div>
+        <div class="shortcut-item"><span>Volume Up (+10%)</span><kbd>Alt + Shift + ↑</kbd></div>
+        <div class="shortcut-item"><span>Volume Down (-10%)</span><kbd>Alt + Shift + ↓</kbd></div>
+        <div class="shortcut-item"><span>Mute / Unmute Tab</span><kbd>Alt + Shift + M</kbd></div>
+      </div>
+      <p class="option-desc" style="margin-top: 10px;">
+        To customize shortcuts or bind the Floating Panel toggle, visit <code>chrome://extensions/shortcuts</code>.
+      </p>
+    </section>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>
